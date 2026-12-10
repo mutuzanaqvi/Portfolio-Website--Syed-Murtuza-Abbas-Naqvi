@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#080d18"/>
+  <rect width="252" height="760" fill="#0d1423"/>
+  <path d="M251 0v760" stroke="#1b2638"/>
+  <text x="34" y="52" fill="#738cff" font-family="Arial,sans-serif" font-size="21" font-weight="700">HELPER AI</text>
+  <text x="34" y="77" fill="#748098" font-family="Arial,sans-serif" font-size="11">PEOPLE OPERATIONS</text>
+  <rect x="22" y="112" width="207" height="46" rx="8" fill="#172238"/>
+  <circle cx="47" cy="135" r="8" fill="#748cff"/>
+  <text x="66" y="140" fill="#f3f5fa" font-family="Arial,sans-serif" font-size="14">Candidates</text>
+  <circle cx="47" cy="189" r="7" fill="#39455a"/>
+  <text x="66" y="194" fill="#a5aec0" font-family="Arial,sans-serif" font-size="14">Open roles</text>
+  <circle cx="47" cy="241" r="7" fill="#39455a"/>
+  <text x="66" y="246" fill="#a5aec0" font-family="Arial,sans-serif" font-size="14">Shortlist</text>
+  <text x="34" y="317" fill="#707c91" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">YOUR WORKSPACE</text>
+  <rect x="28" y="689" width="35" height="35" rx="18" fill="#384b88"/>
+  <text x="40" y="712" fill="#fff" font-family="Arial,sans-serif" font-size="12">MN</text>
+  <text x="76" y="704" fill="#e1e6f0" font-family="Arial,sans-serif" font-size="12">Recruiting team</text>
+  <text x="76" y="720" fill="#7e8ba0" font-family="Arial,sans-serif" font-size="10">Workspace</text>
+  <text x="292" y="56" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700">Candidate overview</text>
+  <text x="292" y="82" fill="#8490a4" font-family="Arial,sans-serif" font-size="13">Review applications and make confident decisions.</text>
+  <rect x="292" y="112" width="860" height="87" rx="12" fill="#111a2b" stroke="#243047"/>
+  <text x="317" y="144" fill="#8d9ab0" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">ACTIVE CANDIDATES</text>
+  <text x="317" y="181" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700">24</text>
+  <text x="490" y="144" fill="#8d9ab0" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">SHORTLISTED</text>
+  <text x="490" y="181" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700">08</text>
+  <text x="665" y="144" fill="#8d9ab0" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">REQUIRES REVIEW</text>
+  <text x="665" y="181" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700">05</text>
+  <rect x="292" y="222" width="860" height="47" rx="9" fill="#111a2b" stroke="#243047"/>
+  <circle cx="316" cy="245" r="7" fill="none" stroke="#8591a5" stroke-width="2"/>
+  <path d="m321 250 5 5" stroke="#8591a5" stroke-width="2"/>
+  <text x="339" y="250" fill="#8490a4" font-family="Arial,sans-serif" font-size="13">Search candidates by name or role...</text>
+  <text x="307" y="305" fill="#7c8aa0" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">CANDIDATE</text>
+  <text x="617" y="305" fill="#7c8aa0" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">APPLIED ROLE</text>
+  <text x="883" y="305" fill="#7c8aa0" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">AI MATCH</text>
+  <text x="1032" y="305" fill="#7c8aa0" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">STATUS</text>
+  <g font-family="Arial,sans-serif">
+    <path d="M292 324h860M292 402h860M292 480h860M292 558h860M292 636h860" stroke="#202a3d"/>
+    <circle cx="326" cy="362" r="19" fill="#273656"/><text x="316" y="367" fill="#dbe4ff" font-size="12">AM</text>
+    <text x="357" y="358" fill="#f1f3f7" font-size="13">Alex Morgan</text><text x="357" y="377" fill="#7e8ba0" font-size="10">alex.morgan@email.com</text>
+    <text x="617" y="366" fill="#c3cad7" font-size="12">Product Designer</text>
+    <rect x="873" y="349" width="73" height="25" rx="13" fill="#123d36"/><text x="889" y="366" fill="#63dfb2" font-size="12" font-weight="700">92%</text>
+    <rect x="1022" y="349" width="103" height="25" rx="13" fill="#242e43"/><text x="1037" y="366" fill="#c4cce0" font-size="10">Shortlisted</text>
+    <circle cx="326" cy="440" r="19" fill="#443250"/><text x="316" y="445" fill="#efdfff" font-size="12">JR</text>
+    <text x="357" y="436" fill="#f1f3f7" font-size="13">Jamie Rivera</text><text x="357" y="455" fill="#7e8ba0" font-size="10">jamie.rivera@email.com</text>
+    <text x="617" y="444" fill="#c3cad7" font-size="12">Frontend Developer</text>
+    <rect x="873" y="427" width="73" height="25" rx="13" fill="#123d36"/><text x="889" y="444" fill="#63dfb2" font-size="12" font-weight="700">86%</text>
+    <rect x="1022" y="427" width="103" height="25" rx="13" fill="#242e43"/><text x="1037" y="444" fill="#c4cce0" font-size="10">In review</text>
+    <circle cx="326" cy="518" r="19" fill="#294048"/><text x="316" y="523" fill="#dbf8fc" font-size="12">SC</text>
+    <text x="357" y="514" fill="#f1f3f7" font-size="13">Sam Chen</text><text x="357" y="533" fill="#7e8ba0" font-size="10">sam.chen@email.com</text>
+    <text x="617" y="522" fill="#c3cad7" font-size="12">Marketing Manager</text>
+    <rect x="873" y="505" width="73" height="25" rx="13" fill="#123d36"/><text x="889" y="522" fill="#63dfb2" font-size="12" font-weight="700">79%</text>
+    <rect x="1022" y="505" width="103" height="25" rx="13" fill="#242e43"/><text x="1037" y="522" fill="#c4cce0" font-size="10">In review</text>
+    <circle cx="326" cy="596" r="19" fill="#4a3c27"/><text x="316" y="601" fill="#ffefd0" font-size="12">TK</text>
+    <text x="357" y="592" fill="#f1f3f7" font-size="13">Taylor Kim</text><text x="357" y="611" fill="#7e8ba0" font-size="10">taylor.kim@email.com</text>
+    <text x="617" y="600" fill="#c3cad7" font-size="12">Data Analyst</text>
+    <rect x="873" y="583" width="73" height="25" rx="13" fill="#123d36"/><text x="889" y="600" fill="#63dfb2" font-size="12" font-weight="700">74%</text>
+    <rect x="1022" y="583" width="103" height="25" rx="13" fill="#242e43"/><text x="1037" y="600" fill="#c4cce0" font-size="10">New</text>
+  </g>
+  <text x="1071" y="721" fill="#707c91" font-family="Arial,sans-serif" font-size="10">Illustrative interface</text>
+</svg>

@@ -1,71 +1,461 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Syed Murtuza Abbas Naqvi — Software Engineer</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-</head>
-<body>
-  <header class="site-header">
-    <div class="container nav-wrapper">
-      <a class="logo" href="index.html">Murtuza.Dev</a>
-      <nav class="site-nav" aria-label="Main Navigation">
-        <button class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation">☰</button>
-        <ul id="primary-menu">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f2ec" />
+    <meta
+      name="description"
+      content="Portfolio of Syed Murtuza Abbas Naqvi — web design, development, digital experiences, and social growth for ambitious brands."
+    />
+    <meta property="og:title" content="Murtuza Naqvi — Web Designer & Developer" />
+    <meta
+      property="og:description"
+      content="Thoughtful websites and digital experiences, designed to move businesses forward."
+    />
+    <meta property="og:type" content="website" />
+    <title>Murtuza Naqvi — Web Designer & Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Murtuza Naqvi home">
+        <span class="wordmark-mark">MN</span>
+        <span class="wordmark-name">Murtuza Naqvi<span class="wordmark-dot">.</span></span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Open menu"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#work">Selected work</a>
+        <a href="#services">What I do</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <section class="hero container">
-    <div class="hero-content reveal">
-      <h1>Software Engineer | Full-Stack & IoT Specialist</h1>
-      <p>I architect scalable backend services, real-time IoT ecosystems, and data-driven web applications. Lead developer of <strong>ADGO</strong> — a real-time smart advertising network.</p>
-      <div class="hero-btns">
-        <a class="btn primary" href="projects.html">Explore Projects</a>
-        <a class="btn outline" href="https://dev-adgoo.pantheonsite.io/" target="_blank">Visit ADGO Live</a>
-      </div>
-    </div>
-    <div class="hero-image reveal">
-      <img src="img/40846.jpg" alt="Software Engineering Workspace" />
-    </div>
-  </section>
+    <main id="main">
+      <section class="hero section-wrap" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Independent web designer & developer</p>
+          <h1>I make the<br />internet work<br /><em>for your business.</em></h1>
+          <div class="hero-bottom">
+            <p class="hero-intro">
+              Thoughtful websites, useful digital products, and social experiences that turn a
+              first click into a lasting connection.
+            </p>
+            <a class="text-link" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <a
+            class="hero-screen"
+            href="https://hostedwebs.com/#home"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit HostedWebs website"
+          >
+            <div class="browser-bar" aria-hidden="true">
+              <span class="browser-dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">hostedwebs.com</span>
+              <span class="browser-menu">•••</span>
+            </div>
+            <img
+              src="assets/hostedwebs-cover.jpg"
+              alt="HostedWebs digital experience showcase"
+              class="cover-brand"
+              fetchpriority="high"
+            />
+            <span class="screen-label">A little more than a website <span>↗</span></span>
+          </a>
+          <div class="hero-note">
+            <span class="note-index">01 / 20</span>
+            <span>Selected work<br />2025 — 2026</span>
+          </div>
+          <div class="orbit-stamp" aria-hidden="true">
+            <span>DESIGN · BUILD · GROW ·</span>
+            <b>✳</b>
+          </div>
+        </div>
+        <div class="hero-footnote"><span>Based online, working worldwide</span><span>Scroll to discover ↓</span></div>
+      </section>
 
-  <section class="features container">
-    <article class="card reveal">
-      <h3>Backend & API Design</h3>
-      <p>Specializing in secure RESTful APIs, microservices, and interoperable data exchange systems for government and private sectors.</p>
-    </article>
-    <article class="card reveal">
-      <h3>IoT & Real-Time Data</h3>
-      <p>Integrating Raspberry Pi hardware with Supabase/PostgreSQL for live GPS tracking, hardware health monitoring, and remote command execution.</p>
-    </article>
-    <article class="card reveal">
-      <h3>Database Management</h3>
-      <p>Expertise in RDBMS (PostgreSQL, MSSQL) design, real-time subscriptions, and optimizing queries for high-traffic environments.</p>
-    </article>
-  </section>
+      <section class="intro-strip" aria-label="Introduction">
+        <p>Good design gets attention.</p>
+        <span class="strip-star" aria-hidden="true">✳</span>
+        <p>Good websites get results.</p>
+      </section>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year"></span> Syed Murtuza Abbas Naqvi. All rights reserved.</p>
+      <section class="work-section section-wrap" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A few things I've made</p>
+            <h2>Selected <em>work.</em></h2>
+          </div>
+          <p class="section-aside">Real client websites, product builds,<br />and homepage concepts.</p>
+        </div>
+
+        <div class="project-toolbar">
+          <span class="project-count"><span id="visible-count">20</span> PROJECTS</span>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work</button>
+            <button class="filter-button" type="button" data-filter="website" aria-pressed="false">Websites</button>
+            <button class="filter-button" type="button" data-filter="product" aria-pressed="false">Digital products</button>
+            <button class="filter-button" type="button" data-filter="concept" aria-pressed="false">Homepage concepts</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-card-featured" data-category="website">
+            <a
+              class="project-image brand-showcase"
+              href="https://hostedwebs.com/#home"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open HostedWebs website"
+            >
+              <img src="assets/hostedwebs-cover.jpg" alt="HostedWebs website showcase with project previews" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>WEB DESIGN · SOCIAL</span><span>LIVE</span></div>
+            <div class="project-title-row">
+              <div><h3>HostedWebs</h3><p>Websites built to sell, not just sit.</p></div>
+              <a class="round-arrow" href="https://hostedwebs.com/#home" target="_blank" rel="noopener noreferrer" aria-label="Visit HostedWebs">↗</a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-featured" data-category="product">
+            <a
+              class="project-image image-dark"
+              href="https://lead-vault-dashboard.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open LeadVault dashboard"
+            >
+              <img src="assets/lead-vault.png" alt="LeadVault dashboard screenshot" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live product ↗</span>
+            </a>
+            <div class="project-meta"><span>PRODUCT · LEAD MANAGEMENT</span><span>LIVE</span></div>
+            <div class="project-title-row">
+              <div><h3>LeadVault Pro</h3><p>A live dashboard for incoming leads and client inquiries.</p></div>
+              <a class="round-arrow" href="https://lead-vault-dashboard.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit LeadVault Pro">↗</a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-wide" data-category="product">
+            <a class="project-image image-dark" href="https://github.com/mutuzanaqvi/Helper-AI-HR" target="_blank" rel="noopener noreferrer" aria-label="View Helper AI HR source code">
+              <img src="assets/helper-ai-hr-preview.svg" alt="Illustrative candidate management dashboard showing AI match scores and review status" loading="lazy" />
+              <span class="image-action" aria-hidden="true">Explore source code ↗</span>
+            </a>
+            <div class="project-meta"><span>PRODUCT · AI-ASSISTED RECRUITING</span><span>GITHUB</span></div>
+            <div class="project-title-row">
+              <div><h3>Helper AI HR</h3><p>Candidate review, AI match analysis, shortlisting, and live updates.</p></div>
+              <a class="round-arrow" href="https://github.com/mutuzanaqvi/Helper-AI-HR" target="_blank" rel="noopener noreferrer" aria-label="Explore Helper AI HR code on GitHub">↗</a>
+            </div>
+            <a class="source-link" href="https://github.com/mutuzanaqvi/Helper-AI-HR" target="_blank" rel="noopener noreferrer">Explore the code <span>↗</span></a>
+          </article>
+
+          <article class="project-card project-card-wide" data-category="product">
+            <a class="project-image" href="https://quick-towing-tracker.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Quick Towing Tracker">
+              <img src="assets/quick-towing-tracker-preview.svg" alt="Illustrative live towing map and driver-arrival dashboard" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live product ↗</span>
+            </a>
+            <div class="project-meta"><span>WEB APP · OPERATIONS</span><span>LIVE</span></div>
+            <div class="project-title-row">
+              <div><h3>Quick Towing Tracker</h3><p>A practical digital tool for a fast-moving towing team.</p></div>
+              <a class="round-arrow" href="https://quick-towing-tracker.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Quick Towing Tracker">↗</a>
+            </div>
+            <div class="project-source-links">
+              <a class="source-link" href="https://github.com/mutuzanaqvi/quick-towing-tracker" target="_blank" rel="noopener noreferrer">Customer tracker code <span>↗</span></a>
+              <a class="source-link" href="https://github.com/mutuzanaqvi/quick-towing-driver" target="_blank" rel="noopener noreferrer">Driver app code <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="website">
+            <a class="project-image" href="https://zcoresystems.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Zcore Systems">
+              <img src="assets/portfolio-zcore.png" alt="Zcore Systems homepage screenshot from the earlier portfolio" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>TECHNOLOGY</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Zcore Systems</h3><p>A confident digital home for a technology brand.</p></div><a class="round-arrow" href="https://zcoresystems.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Zcore Systems">↗</a></div>
+          </article>
+
+          <article class="project-card" data-category="website">
+            <a class="project-image image-warm" href="https://lama.org.uk/" target="_blank" rel="noopener noreferrer" aria-label="Visit LAMA">
+              <img src="assets/lama.png" alt="LAMA homepage screenshot" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>COMMUNITY</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>LAMA</h3><p>A welcoming web experience for an organization.</p></div><a class="round-arrow" href="https://lama.org.uk/" target="_blank" rel="noopener noreferrer" aria-label="Visit LAMA">↗</a></div>
+          </article>
+
+          <article class="project-card" data-category="website">
+            <a class="project-image image-dark logo-preview" href="https://qualityepoxy.ca/" target="_blank" rel="noopener noreferrer" aria-label="Visit Quality Epoxy">
+              <img src="assets/quality-epoxy-cover.png" alt="Quality Epoxy brand mark" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>HOME SERVICES</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Quality Epoxy</h3><p>Turning a specialist service into a clear online offer.</p></div><a class="round-arrow" href="https://qualityepoxy.ca/" target="_blank" rel="noopener noreferrer" aria-label="Visit Quality Epoxy">↗</a></div>
+          </article>
+
+          <article class="project-card" data-category="website">
+            <a class="project-image image-dark" href="https://tjtowing.ca/" target="_blank" rel="noopener noreferrer" aria-label="Visit TJ Towing">
+              <img src="assets/tjtowing-cover.png" alt="TJ Towing brand mark" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>AUTOMOTIVE</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>TJ Towing</h3><p>A direct, mobile-first experience for roadside help.</p></div><a class="round-arrow" href="https://tjtowing.ca/" target="_blank" rel="noopener noreferrer" aria-label="Visit TJ Towing">↗</a></div>
+          </article>
+
+          <article class="project-card" data-category="website">
+            <a class="project-image" href="https://maliktvwallmount.ca/" target="_blank" rel="noopener noreferrer" aria-label="Visit Malik TV Wall Mount">
+              <img src="assets/portfolio-malik-tv.png" alt="Malik TV Wall Mount homepage screenshot from the earlier portfolio" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>HOME SERVICES</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Malik TV Wall Mount</h3><p>Local service, made easy to discover and book.</p></div><a class="round-arrow" href="https://maliktvwallmount.ca/" target="_blank" rel="noopener noreferrer" aria-label="Visit Malik TV Wall Mount">↗</a></div>
+            <a class="source-link" href="https://github.com/mutuzanaqvi/maliktvwallmount" target="_blank" rel="noopener noreferrer">Explore the code <span>↗</span></a>
+            <a class="source-link" href="WEBSITE%20REPORT%20Malik%20TV%20Wall%20Mount.webp" target="_blank" rel="noopener noreferrer">See the supplied PageSpeed report <span>↗</span></a>
+          </article>
+
+          <article class="project-card project-card-wide" data-category="website">
+            <a class="project-image image-dark" href="https://quicktowingtoronto.ca/" target="_blank" rel="noopener noreferrer" aria-label="Visit Quick Towing Toronto">
+              <img src="assets/quick-towing-showcase.jpg" alt="Quick Towing Toronto homepage preview" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>AUTOMOTIVE · PERFORMANCE</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Quick Towing Toronto</h3><p>High-visibility roadside assistance with a mobile-first experience.</p></div><a class="round-arrow" href="https://quicktowingtoronto.ca/" target="_blank" rel="noopener noreferrer" aria-label="Visit Quick Towing Toronto">↗</a></div>
+            <a class="source-link" href="WEBSITE%20REPORTS%20QUICK%20TOWING%20TORONTO.png" target="_blank" rel="noopener noreferrer">See the supplied PageSpeed report <span>↗</span></a>
+          </article>
+
+          <article class="project-card" data-category="website">
+            <a class="project-image image-dark logo-preview" href="https://407gtatowing.ca/" target="_blank" rel="noopener noreferrer" aria-label="Visit 407 GTA Towing">
+              <img src="assets/407-gta-logo.png" alt="407 GTA Towing brand mark" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>AUTOMOTIVE</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>407 GTA Towing</h3><p>A clear service website for drivers who need help now.</p></div><a class="round-arrow" href="https://407gtatowing.ca/" target="_blank" rel="noopener noreferrer" aria-label="Visit 407 GTA Towing">↗</a></div>
+          </article>
+
+          <article class="project-card" data-category="website">
+            <a class="project-image image-warm" href="https://fullstakecpa.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Fullstake CPA">
+              <img src="assets/fullstake-cpa.png" alt="Fullstake CPA homepage screenshot" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>FINANCE</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Fullstake CPA</h3><p>A polished online presence for accounting services.</p></div><a class="round-arrow" href="https://fullstakecpa.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Fullstake CPA">↗</a></div>
+            <a class="source-link" href="https://github.com/mutuzanaqvi/fullstakeCPA" target="_blank" rel="noopener noreferrer">Explore the code <span>↗</span></a>
+          </article>
+
+          <article class="project-card" data-category="website">
+            <a class="project-image image-dark logo-preview" href="https://ihyaussunnah.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit Ihyaussunnah">
+              <img src="assets/ihyaussunnah-logo.png" alt="Ihya Us Sunnah community organization logo" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>COMMUNITY ORGANIZATION</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Ihyaussunnah</h3><p>Purpose-led digital presence for a community organization.</p></div><a class="round-arrow" href="https://ihyaussunnah.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit Ihyaussunnah">↗</a></div>
+          </article>
+
+          <article class="project-card" data-category="website">
+            <a class="project-image image-warm" href="https://econconstruction.pk/" target="_blank" rel="noopener noreferrer" aria-label="Visit Econ Construction">
+              <img src="assets/econ-construction.png" alt="Econ Construction homepage screenshot" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View live site ↗</span>
+            </a>
+            <div class="project-meta"><span>CONSTRUCTION</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Econ Construction</h3><p>Bringing a construction business and its work online.</p></div><a class="round-arrow" href="https://econconstruction.pk/" target="_blank" rel="noopener noreferrer" aria-label="Visit Econ Construction">↗</a></div>
+            <a class="source-link" href="website%20reports%20econ%20construction.webp" target="_blank" rel="noopener noreferrer">See the supplied PageSpeed report <span>↗</span></a>
+          </article>
+
+          <article class="project-card project-card-featured concept-card" data-category="concept">
+            <a class="project-image" href="https://ussheepskin.com/" target="_blank" rel="noopener noreferrer" aria-label="View U.S. Sheepskin homepage">
+              <img src="assets/engel-hero.jfif" alt="U.S. Sheepskin homepage hero photography from the Engel project" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View homepage ↗</span>
+            </a>
+            <div class="project-meta"><span>ECOMMERCE · HOMEPAGE DESIGN</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Engel / U.S. Sheepskin</h3><p>Homepage design for a specialist sheepskin retailer.</p></div><a class="round-arrow" href="https://ussheepskin.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit U.S. Sheepskin">↗</a></div>
+            <a class="source-link" href="https://github.com/lucaarcher001-ux/engel" target="_blank" rel="noopener noreferrer">View homepage project <span>↗</span></a>
+          </article>
+
+          <article class="project-card concept-card" data-category="concept">
+            <a class="project-image image-warm" href="https://lucaarcher001-ux.github.io/apex/" target="_blank" rel="noopener noreferrer" aria-label="View Apex Press homepage">
+              <img src="assets/apex.png" alt="Apex Press homepage screenshot" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View homepage ↗</span>
+            </a>
+            <div class="project-meta"><span>PUBLISHING · HOMEPAGE DESIGN</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Apex Press</h3><p>A bold publishing homepage with an editorial feel.</p></div><a class="round-arrow" href="https://lucaarcher001-ux.github.io/apex/" target="_blank" rel="noopener noreferrer" aria-label="Visit Apex Press homepage">↗</a></div>
+            <a class="source-link" href="https://github.com/lucaarcher001-ux/apex" target="_blank" rel="noopener noreferrer">View homepage project <span>↗</span></a>
+          </article>
+
+          <article class="project-card concept-card" data-category="concept">
+            <a class="project-image image-dark" href="https://lucaarcher001-ux.github.io/stick/" target="_blank" rel="noopener noreferrer" aria-label="View GRIPSTIC homepage">
+              <img src="assets/stick.png" alt="GRIPSTIC homepage screenshot" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View homepage ↗</span>
+            </a>
+            <div class="project-meta"><span>ECOMMERCE · HOMEPAGE DESIGN</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>GRIPSTIC</h3><p>A lively storefront homepage for an everyday essentials brand.</p></div><a class="round-arrow" href="https://lucaarcher001-ux.github.io/stick/" target="_blank" rel="noopener noreferrer" aria-label="Visit GRIPSTIC homepage">↗</a></div>
+            <a class="source-link" href="https://github.com/lucaarcher001-ux/stick" target="_blank" rel="noopener noreferrer">View homepage project <span>↗</span></a>
+          </article>
+
+          <article class="project-card concept-card" data-category="concept">
+            <a class="project-image image-dark" href="https://lucaarcher001-ux.github.io/engelhightpointwithoutgrass/" target="_blank" rel="noopener noreferrer" aria-label="View HP Hunting Gear homepage">
+              <img src="assets/highpoint-no-grass-hero.webp" alt="Hunter holding a product against a cutout, grass-free backdrop in the HP Hunting Gear homepage" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View homepage ↗</span>
+            </a>
+            <div class="project-meta"><span>OUTDOOR · HOMEPAGE DESIGN</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>HP Hunting Gear — Open Sky</h3><p>A grass-free hero variation focused on the hunter and product.</p></div><a class="round-arrow" href="https://lucaarcher001-ux.github.io/engelhightpointwithoutgrass/" target="_blank" rel="noopener noreferrer" aria-label="Visit HP Hunting Gear concept">↗</a></div>
+            <a class="source-link" href="http://github.com/lucaarcher001-ux/engelhightpointwithoutgrass" target="_blank" rel="noopener noreferrer">View homepage project <span>↗</span></a>
+          </article>
+
+          <article class="project-card concept-card" data-category="concept">
+            <a class="project-image image-dark" href="https://lucaarcher001-ux.github.io/highpoint/" target="_blank" rel="noopener noreferrer" aria-label="View Highpoint homepage">
+              <img src="assets/highpoint.png" alt="HP Hunting Gear Highpoint homepage screenshot" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View homepage ↗</span>
+            </a>
+            <div class="project-meta"><span>OUTDOOR · HOMEPAGE DESIGN</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Highpoint</h3><p>An outdoors-focused homepage built around hunting gear.</p></div><a class="round-arrow" href="https://lucaarcher001-ux.github.io/highpoint/" target="_blank" rel="noopener noreferrer" aria-label="Visit Highpoint homepage">↗</a></div>
+            <a class="source-link" href="https://github.com/lucaarcher001-ux/highpoint" target="_blank" rel="noopener noreferrer">View homepage project <span>↗</span></a>
+          </article>
+
+          <article class="project-card project-card-wide concept-card" data-category="concept">
+            <a class="project-image image-warm" href="https://lucaarcher001-ux.github.io/example-websites-saloon/" target="_blank" rel="noopener noreferrer" aria-label="View saloon website homepage">
+              <img src="assets/saloon-preview.svg" alt="Illustrative homepage preview for Aurelia Studio salon" loading="lazy" />
+              <span class="image-action" aria-hidden="true">View homepage ↗</span>
+            </a>
+            <div class="project-meta"><span>BEAUTY · HOMEPAGE DESIGN</span><span>LIVE</span></div>
+            <div class="project-title-row"><div><h3>Aurelia Studio</h3><p>A refined, appointment-focused homepage for a salon and beauty studio.</p></div><a class="round-arrow" href="https://lucaarcher001-ux.github.io/example-websites-saloon/" target="_blank" rel="noopener noreferrer" aria-label="Visit Aurelia Studio homepage">↗</a></div>
+            <a class="source-link" href="https://github.com/lucaarcher001-ux/example-websites-saloon" target="_blank" rel="noopener noreferrer">View homepage project <span>↗</span></a>
+          </article>
+        </div>
+        <aside class="more-work">
+          <p class="eyebrow">More work in the lab</p>
+          <div class="more-work-links">
+            <a href="https://github.com/mutuzanaqvi/Portfolio-Website--Syed-Murtuza-Abbas-Naqvi" target="_blank" rel="noopener noreferrer">Previous portfolio <span>↗</span></a>
+            <a href="https://github.com/mutuzanaqvi/Jeans-sCoffe" target="_blank" rel="noopener noreferrer">Jean's Coffee <span>↗</span></a>
+            <a href="https://github.com/mutuzanaqvi/WPL-learning" target="_blank" rel="noopener noreferrer">Web programming exercises <span>↗</span></a>
+            <a href="https://github.com/mutuzanaqvi/kitimattowingservices" target="_blank" rel="noopener noreferrer">Kitimat Towing website project <span>↗</span></a>
+          </div>
+        </aside>
+      </section>
+
+      <section class="services-section" id="services">
+        <div class="section-wrap services-layout">
+          <div class="services-intro">
+            <p class="eyebrow">From first sketch to live site</p>
+            <h2>Small details.<br /><em>Big picture.</em></h2>
+            <p>I bring design, development, and digital growth together, so every part of your online presence feels like it belongs.</p>
+          </div>
+          <div class="service-list">
+            <article class="service-row"><span>01</span><div><h3>Web design & development</h3><p>Responsive, polished websites shaped around your brand and your customers.</p></div><span class="service-plus">↗</span></article>
+            <article class="service-row"><span>02</span><div><h3>Landing pages & storefronts</h3><p>Focused homepages and ecommerce experiences that make the next step obvious.</p></div><span class="service-plus">↗</span></article>
+            <article class="service-row"><span>03</span><div><h3>Web apps & dashboards</h3><p>Useful tools for real work, from live tracking to candidate management.</p></div><span class="service-plus">↗</span></article>
+            <article class="service-row"><span>04</span><div><h3>SEO, speed & social</h3><p>Performance-minded improvements and social content that keep your brand moving.</p></div><span class="service-plus">↗</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section section-wrap" id="about">
+        <div class="about-mark" aria-hidden="true">M<span>.</span></div>
+        <div class="about-copy">
+          <p class="eyebrow">A bit about me</p>
+          <h2>Hi, I'm Syed<br />Murtuza Abbas Naqvi.</h2>
+          <p class="about-lead">
+            I partner with people who want their online presence to feel as thoughtful as the work
+            they do.
+          </p>
+          <p class="about-body">
+            My work spans brand websites, practical web apps, homepage concepts, and social media.
+            I care about clear communication, quick-loading pages, and making every screen feel
+            intentional — from the first impression to the final detail.
+          </p>
+          <div class="skill-tags" aria-label="Skills">
+            <span>Web design</span><span>HTML & CSS</span><span>JavaScript</span><span>React</span>
+            <span>Responsive UI</span><span>SEO & performance</span><span>Social media</span>
+          </div>
+          <a class="text-link" href="https://github.com/mutuzanaqvi" target="_blank" rel="noopener noreferrer">More on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="proof-section">
+        <div class="section-wrap proof-layout">
+          <div>
+            <p class="eyebrow">Built with care, measured in the real world</p>
+            <h2>Beautiful is good.<br /><em>Fast is better.</em></h2>
+            <p class="proof-copy">Your shared mobile PageSpeed snapshot for Quick Towing Toronto reports 98 performance, 95 accessibility, 96 best practices, and 100 SEO.</p>
+            <a class="text-link" href="WEBSITE%20REPORTS%20QUICK%20TOWING%20TORONTO.png" target="_blank" rel="noopener noreferrer">Open the PageSpeed report <span aria-hidden="true">↗</span></a>
+          </div>
+          <a class="proof-image" href="WEBSITE%20REPORTS%20QUICK%20TOWING%20TORONTO.png" target="_blank" rel="noopener noreferrer" aria-label="Open Quick Towing Toronto PageSpeed report">
+            <img src="WEBSITE%20REPORTS%20QUICK%20TOWING%20TORONTO.png" alt="Google PageSpeed Insights mobile report for Quick Towing Toronto" loading="lazy" />
+            <span>QUICK TOWING TORONTO · MOBILE REPORT</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="social-section section-wrap">
+        <div class="social-copy">
+          <p class="eyebrow">Beyond the browser</p>
+          <h2>Stories, not<br /><em>just posts.</em></h2>
+          <p>Social content and ongoing brand support for teams ready to show up consistently.</p>
+        </div>
+        <div class="social-links-grid">
+          <a class="social-card" href="https://www.instagram.com/hostedwebs/" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">◎</span><span class="social-card-label">INSTAGRAM · HOSTEDWEBS</span><strong>HostedWebs</strong><span class="social-arrow">↗</span>
+          </a>
+          <a class="social-card" href="https://www.instagram.com/quicktowingtoronto/" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">◎</span><span class="social-card-label">INSTAGRAM · QUICK TOWING</span><strong>Quick Towing Toronto</strong><span class="social-arrow">↗</span>
+          </a>
+          <a class="social-preview" href="https://www.instagram.com/hostedwebs/" target="_blank" rel="noopener noreferrer" aria-label="See HostedWebs social media work">
+            <img src="socialhostedwebs.png" alt="HostedWebs Instagram profile and content grid" loading="lazy" />
+            <span>CONTENT THAT CARRIES YOUR BRAND ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="section-wrap contact-inner">
+          <p class="eyebrow"><span class="status-dot"></span> Have a good one in mind?</p>
+          <h2>Let's make<br /><em>something matter.</em></h2>
+          <div class="contact-bottom">
+            <div class="contact-copy">
+              <p>Have a website, idea, or next chapter in mind? I'd love to hear about it.</p>
+              <div class="contact-links" aria-label="Connect with Murtuza">
+                <a href="https://www.linkedin.com/in/syed-murtuza-abbas-naqvi-8501b3237/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="https://www.instagram.com/naqvifications/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+                <a href="https://wa.me/923497493235" target="_blank" rel="noopener noreferrer">WhatsApp · +92 349 7493235 ↗</a>
+              </div>
+            </div>
+            <a class="contact-cta" href="https://wa.me/923497493235" target="_blank" rel="noopener noreferrer">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="wordmark" href="#top" aria-label="Back to top">
+        <span class="wordmark-mark">MN</span>
+        <span class="wordmark-name">Murtuza Naqvi<span class="wordmark-dot">.</span></span>
+      </a>
+      <span class="footer-copy">© <span id="year"></span> Syed Murtuza Abbas Naqvi</span>
       <div class="footer-links">
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
+        <a href="https://github.com/mutuzanaqvi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/syed-murtuza-abbas-naqvi-8501b3237/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://www.instagram.com/naqvifications/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="https://wa.me/923497493235" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+        <a href="#top">Back to top ↑</a>
       </div>
-    </div>
-  </footer>
-
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-  <script src="js/script.js"></script>
-</body>
+    </footer>
+  </body>
 </html>

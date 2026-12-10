@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#111615"/>
+  <rect x="18" y="18" width="1164" height="724" rx="18" fill="#f4f3ed"/>
+  <path d="M18 37a19 19 0 0 1 19-19h1126a19 19 0 0 1 19 19v55H18z" fill="#fff"/>
+  <circle cx="48" cy="55" r="7" fill="#e5856d"/><circle cx="70" cy="55" r="7" fill="#eac66b"/><circle cx="92" cy="55" r="7" fill="#92bb83"/>
+  <rect x="415" y="42" width="370" height="26" rx="13" fill="#f0f0eb"/>
+  <text x="536" y="59" fill="#737870" font-family="Arial,sans-serif" font-size="11">quicktowingtoronto.ca · tracker</text>
+  <rect x="52" y="122" width="690" height="558" rx="14" fill="#e6e9dc"/>
+  <path d="M71 204 213 158l139 38 102-39 117 28 124-48M51 335l144-30 123 49 151-50 120 18 153-43M71 485l145-47 111 33 130-45 133 36 151-50M73 601l103-42 146 25 110-51 145 48 164-37" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <path d="M266 123 283 229 242 329 325 432 263 555 298 680M525 115l-22 111 65 93-26 113 70 106-11 149M682 150l-80 69 37 112-66 89 49 107-48 109" fill="none" stroke="#d3d8c8" stroke-width="12" stroke-linecap="round"/>
+  <path d="m167 521 86-47 85-22 91-91 74-43 72 6" fill="none" stroke="#c66b43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="170" cy="520" r="16" fill="#fff" stroke="#c66b43" stroke-width="6"/>
+  <circle cx="576" cy="324" r="22" fill="#6c8c42" stroke="#fff" stroke-width="7"/>
+  <path d="M576 314a10 10 0 0 0-10 10c0 8 10 21 10 21s10-13 10-21a10 10 0 0 0-10-10m0 14a4 4 0 1 1 0-8 4 4 0 0 1 0 8" fill="#fff"/>
+  <rect x="75" y="142" width="255" height="43" rx="21" fill="#fff"/><circle cx="98" cy="163" r="6" fill="#8ead4e"/><text x="114" y="167" fill="#343a32" font-family="Arial,sans-serif" font-size="12">Driver is on the way</text>
+  <rect x="51" y="701" width="692" height="25" rx="12" fill="#fff"/><text x="74" y="718" fill="#626a60" font-family="Arial,sans-serif" font-size="10">ILLUSTRATIVE MAP · LIVE LOCATION UPDATES</text>
+  <text x="783" y="142" fill="#74796e" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">YOUR TOW · LIVE UPDATE</text>
+  <text x="783" y="184" fill="#202820" font-family="Arial,sans-serif" font-size="29" font-weight="700">Help is on the way.</text>
+  <text x="783" y="211" fill="#74796e" font-family="Arial,sans-serif" font-size="13">A clear view of your driver's progress.</text>
+  <rect x="783" y="244" width="351" height="137" rx="13" fill="#fff"/>
+  <text x="805" y="273" fill="#777d70" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">ESTIMATED ARRIVAL</text>
+  <text x="805" y="332" fill="#232a22" font-family="Arial,sans-serif" font-size="49" font-weight="700">12 <tspan fill="#7d8477" font-size="20" font-weight="400">min</tspan></text>
+  <rect x="1015" y="265" width="91" height="31" rx="16" fill="#edf3df"/><circle cx="1033" cy="280" r="5" fill="#7e9d45"/><text x="1045" y="284" fill="#5f743d" font-family="Arial,sans-serif" font-size="10">EN ROUTE</text>
+  <rect x="783" y="399" width="169" height="86" rx="12" fill="#fff"/>
+  <text x="803" y="429" fill="#777d70" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">DISTANCE</text>
+  <text x="803" y="463" fill="#283027" font-family="Arial,sans-serif" font-size="25" font-weight="700">3.4 km</text>
+  <rect x="965" y="399" width="169" height="86" rx="12" fill="#fff"/>
+  <text x="985" y="429" fill="#777d70" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">LAST UPDATE</text>
+  <text x="985" y="463" fill="#283027" font-family="Arial,sans-serif" font-size="19" font-weight="700">Just now</text>
+  <path d="M801 531h313" stroke="#dedfd6"/>
+  <circle cx="813" cy="566" r="8" fill="#789548"/><path d="M813 575v24" stroke="#c5cabb" stroke-width="2"/>
+  <text x="836" y="570" fill="#33392f" font-family="Arial,sans-serif" font-size="13" font-weight="700">Driver dispatched</text>
+  <text x="836" y="589" fill="#7a8074" font-family="Arial,sans-serif" font-size="11">Your driver is heading to your location.</text>
+  <circle cx="813" cy="625" r="8" fill="#e8e9e2" stroke="#aeb4a3" stroke-width="2"/>
+  <text x="836" y="629" fill="#62695d" font-family="Arial,sans-serif" font-size="13">Arriving at pickup</text>
+  <text x="1050" y="720" fill="#73796d" font-family="Arial,sans-serif" font-size="10">Illustrative interface</text>
+</svg>

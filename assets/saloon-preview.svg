@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="overlay" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1b1a1b" stop-opacity=".65"/>
+      <stop offset=".65" stop-color="#1b1a1b" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#1b1a1b" stop-opacity=".28"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#f4f0e9"/>
+  <rect x="0" y="0" width="1200" height="74" fill="#fffdf9"/>
+  <text x="57" y="44" fill="#211e1d" font-family="Georgia,serif" font-size="21" letter-spacing="2">AURELIA</text>
+  <text x="58" y="61" fill="#8b806d" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">STUDIO · SOHO</text>
+  <text x="520" y="44" fill="#514b43" font-family="Arial,sans-serif" font-size="11">SERVICES</text>
+  <text x="615" y="44" fill="#514b43" font-family="Arial,sans-serif" font-size="11">OUR STUDIO</text>
+  <text x="731" y="44" fill="#514b43" font-family="Arial,sans-serif" font-size="11">THE TEAM</text>
+  <text x="830" y="44" fill="#514b43" font-family="Arial,sans-serif" font-size="11">JOURNAL</text>
+  <rect x="987" y="20" width="157" height="35" rx="17" fill="#292521"/>
+  <text x="1018" y="42" fill="#fff" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">BOOK AN APPOINTMENT</text>
+  <image href="saloon-hero.jpg" x="30" y="98" width="1140" height="538" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="30" y="98" width="1140" height="538" fill="url(#overlay)"/>
+  <text x="86" y="229" fill="#f2e7d4" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">A QUIETER KIND OF LUXURY</text>
+  <text x="82" y="301" fill="#fffdf9" font-family="Georgia,serif" font-size="67">Your hair,</text>
+  <text x="82" y="371" fill="#fffdf9" font-family="Georgia,serif" font-size="67" font-style="italic">beautifully you.</text>
+  <text x="86" y="416" fill="#f4eee5" font-family="Arial,sans-serif" font-size="14">Considered cuts, modern color and a little time to yourself.</text>
+  <rect x="86" y="448" width="176" height="47" rx="23" fill="#efe4d3"/>
+  <text x="111" y="477" fill="#2c2823" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">EXPLORE THE STUDIO  ↗</text>
+  <rect x="0" y="658" width="1200" height="102" fill="#f4f0e9"/>
+  <text x="59" y="704" fill="#766f64" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">THE STUDIO</text>
+  <text x="58" y="731" fill="#37332e" font-family="Georgia,serif" font-size="18">Modern hair care, with room to breathe.</text>
+  <text x="1008" y="723" fill="#766f64" font-family="Arial,sans-serif" font-size="9" letter-spacing="1">HOMEPAGE PREVIEW</text>
+</svg>
